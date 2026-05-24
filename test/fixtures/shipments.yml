@@ -1,0 +1,17 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  shipment_type: MyString
+  total_loaded_weight: 1.5
+  organization: one
+  order: one
+  fleet: one
+  checkpoints: 
+
+two:
+  shipment_type: MyString
+  total_loaded_weight: 1.5
+  organization: two
+  order: two
+  fleet: two
+  checkpoints: 

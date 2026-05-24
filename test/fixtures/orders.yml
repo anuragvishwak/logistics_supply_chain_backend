@@ -1,0 +1,31 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  client_name: MyString
+  order_date: MyString
+  priority: MyString
+  product_category: MyString
+  quantity: MyString
+  total_weight: MyString
+  item_description: MyString
+  pickup_address: MyString
+  delivery_address: MyString
+  distance: MyString
+  service_type: MyString
+  order_value: MyString
+  payment_term: MyString
+
+two:
+  client_name: MyString
+  order_date: MyString
+  priority: MyString
+  product_category: MyString
+  quantity: MyString
+  total_weight: MyString
+  item_description: MyString
+  pickup_address: MyString
+  delivery_address: MyString
+  distance: MyString
+  service_type: MyString
+  order_value: MyString
+  payment_term: MyString

@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  entity_name: MyString
+  tax_identification: MyString
+  location: MyString
+  operational_capacity: MyString
+  currency_preference: MyString
+
+two:
+  entity_name: MyString
+  tax_identification: MyString
+  location: MyString
+  operational_capacity: MyString
+  currency_preference: MyString
