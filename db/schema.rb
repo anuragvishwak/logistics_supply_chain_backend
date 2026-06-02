@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_05_08_075828) do
+ActiveRecord::Schema[8.1].define(version: 2026_05_25_113552) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "pg_catalog.plpgsql"
 
@@ -43,6 +43,10 @@ ActiveRecord::Schema[8.1].define(version: 2026_05_08_075828) do
     t.string "client_name"
     t.datetime "created_at", null: false
     t.string "delivery_address"
+    t.string "delivery_city"
+    t.string "delivery_country"
+    t.string "delivery_pincode"
+    t.string "delivery_state"
     t.string "distance"
     t.string "item_description"
     t.string "order_date"
@@ -50,6 +54,10 @@ ActiveRecord::Schema[8.1].define(version: 2026_05_08_075828) do
     t.integer "organization_id"
     t.string "payment_term"
     t.string "pickup_address"
+    t.string "pickup_city"
+    t.string "pickup_country"
+    t.string "pickup_pincode"
+    t.string "pickup_state"
     t.string "priority"
     t.string "product_category"
     t.string "quantity"
